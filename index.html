@@ -5,7 +5,7 @@
 /* LeadVox: uma consulta antecipada, cache completo por 60s e prazo de rede. */
 (function(){
   "use strict";
-  var endpoint = "https://webhook.lv-mktdeconversa.com/webhook/estoque-startcar", pending;
+  var endpoint = "https://n8n.leadvox.com.br/webhook/estoque-startcar", pending;
   function lista(d){ return Array.isArray(d) ? d : d && d.veiculos; }
   function valido(d){
     var a=lista(d);
@@ -1263,7 +1263,7 @@ h1, h2, h3, .t {
    Enquanto estiver com SEU-N8N, o site usa o estoque embutido
    abaixo. Troque pela URL real e a vitrine passa a ser ao vivo.
    ========================================================= */
-var API_ESTOQUE = 'https://webhook.lv-mktdeconversa.com/webhook/estoque-startcar';
+var API_ESTOQUE = 'https://n8n.leadvox.com.br/webhook/estoque-startcar';
 
 var LOJA = {
   api: API_ESTOQUE,
